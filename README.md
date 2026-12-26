@@ -1,5 +1,3 @@
-**Utkarsh-Verm/Utkarsh-Verm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 # Hi there, I'm Utkarsh Verma 👋
 
 ### Full-Stack Web Developer | AI & Computer Vision Builder | Open for Freelance Projects
