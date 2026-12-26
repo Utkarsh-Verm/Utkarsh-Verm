@@ -1,6 +1,3 @@
-## Hi there 👋
-
-<!--
 **Utkarsh-Verm/Utkarsh-Verm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 # Hi there, I'm Utkarsh Verma 👋
@@ -70,8 +67,8 @@ A real-time synchronized viewing web app built with **React, TypeScript, Vite, N
 
 Available for **freelance projects**, contract work, and full-time opportunities.
 
-- **Email:** [utkarshhv@gmail.com]
-- **LinkedIn:** [https://www.linkedin.com/in/utkarsh-v23/]
-- **Portfolio:** [Coming soon]
+- **Email:** utkarshhv@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/utkarsh-v23/
+- **Portfolio:** Coming soon
 
 *"Let's turn your idea into a deployed, working product."*
